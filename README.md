@@ -1,42 +1,40 @@
-### Hi, I'm Gabin, currently 19 years old. I'm a student in computer science, and I love creating projects and learning new things. On this GitHub, you'll find various open-source projects. Have fun!
+<div align="center">
 
-My [CV](https://capellegab.github.io/myCV/)
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" width="100%" alt="Gabin Capelle: fullstack, systems and games developer" /></picture>
 
+<a href="https://www.gabincapelle.fr"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-portfolio-light.svg"><img src="assets/btn-portfolio.svg" alt="Portfolio and CV" /></picture></a>
+<a href="https://www.linkedin.com/in/gabincapelle"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-linkedin-light.svg"><img src="assets/btn-linkedin.svg" alt="LinkedIn" /></picture></a>
+<a href="mailto:gabin.capelle.pro@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg"><img src="assets/btn-email.svg" alt="Email" /></picture></a>
 
-- 🔭 I'm currently working on a [Libee](https://github.com/CapelleGab/libee).   <img src="https://visitor-badge.laobi.icu/badge?page_id=CapelleGab.CapelleGab&"  />
-- 💻 I use [Cursor](https://www.cursor.com/), [IntelliJ IDEA](https://www.jetbrains.com/idea/), [PHPStorm](https://www.jetbrains.com/phpstorm/), and [Docker](https://www.docker.com/).
-- 📫 How to reach me: [Discord](https://discord.gg/DWcEw9MSg5) & [Mail](mailto:gabin.capelle.pro@gmail.com).
-- 🇫🇷 I live and study in Paris.
+</div>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=CapelleGab&theme=discord&margin-w=60&no-bg=true&no-frame=true)](https://github.com/CapelleGab)
+### 👋 Hi, I'm Gabin
 
-## 🌍 Programming languages:
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+I'm an apprentice fullstack developer at **Everbloo** and an engineering student at **ETNA**, in Paris.
+I build web applications, enjoy low-level programming in **Rust, C and C++**, and make games with **Unreal Engine 5**.
+I learned the fundamentals by hand, and today I use AI heavily as part of my workflow.
 
-## 📑 Currently Learning:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+Open to freelance projects. [Get in touch](mailto:gabin.capelle.pro@gmail.com).
 
-## 📦 Databases:
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCB2F?style=for-the-badge&logo=firebase&logoColor=white)
+### 🔭 Currently building
 
-## 🔧 OS:
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
+- **Versity**: a version control tool designed to handle large files *(private for now)*
+- **Bombing**: a recompilation tool *(private for now)*
+- Production projects at **Everbloo** *(private)*
 
-## 🚩 Projects:
-  | Name                  | Link                                      | Description                                                                 |
-  |-----------------------|-------------------------------------------|-----------------------------------------------------------------------------|
-  | [Git-Tutor](https://github.com/CapelleGab/Git-Tutor) | [Git-Tutor](https://github.com/CapelleGab/Git-Tutor) | CLI TOOL for learn git command line for beginner                  |
-  | [PDF2Markdown](https://github.com/CapelleGab/PDF2Markdown) | [PDF2Markdown](https://github.com/CapelleGab/PDF2Markdown)  | Plugin PDF to Markdown pour Obsidian                  |
-  | [Say.It](https://github.com/CapelleGab/Say.it) | [Say.It](https://github.com/CapelleGab/Say.it)  | WebApp pour retrouver les séquences de citation que tu as en tête               |
-  | [JokeVote](https://github.com/CapelleGab/JokeVote) | [JokeVote](https://github.com/CapelleGab/JokeVote) | Générateur de blague.                                        |
-  | [Pokédex](https://github.com/CapelleGab/pokedex-react) | [Pokédex](https://github.com/CapelleGab/pokedex-react) | Application Web de Pokédex.                           |
+### 🚀 Open source
 
-<img align="left" alt="My Github Stats" src="https://github-readme-stats.vercel.app/api?username=CapelleGab&count_private=true&show_icons=true&hide_border=true&theme=dracula" />
-<img align="left" alt="My Top languages used" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CapelleGab&hide_border=true&theme=dracula" />
+<div align="center">
+<a href="https://github.com/CapelleGab/obsidian-pdf2markdown"><picture><source media="(prefers-color-scheme: light)" srcset="assets/pdf2markdown-light.svg"><img src="assets/pdf2markdown.svg" width="49%" alt="obsidian-pdf2markdown" /></picture></a>
+<a href="https://github.com/CapelleGab/Git-Tutor"><picture><source media="(prefers-color-scheme: light)" srcset="assets/git-tutor-light.svg"><img src="assets/git-tutor.svg" width="49%" alt="Git-Tutor" /></picture></a>
+<a href="https://github.com/CapelleGab/ft_ls"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ft_ls-light.svg"><img src="assets/ft_ls.svg" width="49%" alt="ft_ls" /></picture></a>
+<a href="https://github.com/CapelleGab/ft_ping"><picture><source media="(prefers-color-scheme: light)" srcset="assets/ft_ping-light.svg"><img src="assets/ft_ping.svg" width="49%" alt="ft_ping" /></picture></a>
+</div>
+
+### 🧰 Stack
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack.svg" width="100%" alt="Rust, C, C++, Unreal Engine 5, TypeScript, JavaScript, React, Vue, Angular, PHP, Java, Python, MySQL, PostgreSQL, Git, Versity, Docker, macOS, Windows, Debian" /></picture>
+
+### 📈 Activity
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats.svg" width="100%" alt="GitHub statistics" /></picture>
